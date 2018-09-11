@@ -27,20 +27,22 @@ P3. O professor envia a solução para o sistema que  para aluno ([A1](#a1))
 ### Fluxo Alternativo 1
 A1.1. Após o P1, o professor cria opções para a dúvida. 
 A1.2. Após o P1, o professor busca a melhor opção de solução entre as possíveis . 
-A1.3. .  
+A1.3. Retorna para P1.  
 
 <a name="a2"/>
 
-### Fluxo Alternativo 2
-A2.1. .  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
-
+### Cancelar a resposta
+A2.1. Em qualquer momento entre P1 e P1, Professor decide cancelar a resposta.  
+A2.2. Sistema solicita uma confirmação do cancelamento para Professor.  
+A2.3. Professor confirma o cancelamento.  
+A2.4. Sistema solicita que o professor informe se deseja salvar o que já foi feito até o momento.
+A2.5. Professor salva o que já foi feito.
+A2.6. Caso de uso encerra.
 ## Fluxos de Exceção:  
 
 
 
 ### E1. Pergunta não pode ser respondida.  
 E1.1. Em P2, professor verifica que não há uma resposta para a dúvida.  
-E1.2. O sistema exibe mensagem de erro[MSG005].  
+E1.2. O sistema exibe mensagem de erro[MSG001].  
 E1.3. Caso de uso se encerra.  
