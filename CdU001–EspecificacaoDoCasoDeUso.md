@@ -1,4 +1,4 @@
-# CdU001 - Especificação do Caso de Uso
+# CdU001 - Responder dúvidas
 
 
 ### Histórico da Revisão
@@ -15,19 +15,19 @@ Data|Versão|Descrição|Autor
  - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
-P4. ...
+P1. O professor visualiza as dúvidas deixadas pelo aluno.
+P2. O professor formula uma solução ou resposta para a dúvida.([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
+P3. O professor envia a solução para o sistema que  para aluno ([A1](#a1))   
+
 
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
 
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
+### Fluxo Alternativo 1
+A1.1. Após o P1, o professor cria opções para a dúvida. 
+A1.2.  Após o P1, o professor busca a melhor opção de solução entre as possíveis . 
+A1.3. .  
 
 <a name="a2"/>
 
