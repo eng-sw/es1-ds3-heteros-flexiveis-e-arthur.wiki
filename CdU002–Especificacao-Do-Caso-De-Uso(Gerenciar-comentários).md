@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+|11/09||------|criação da pagina para o caso de uso gerenciar comentarios|Vitória Quintana
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Aluno]-(Gerenciar Comentários)"/>
 
@@ -28,16 +28,16 @@ P6.Caso de uso se encerra.
 
 ### Fluxo Alternativo 1
 A1.1. Após o P3, o professor cria opções para responder o comentário.    
-A1.2. O professor separa as opções para que seja do tipo do comentário.   
+A1.2. O professor separa as opções para que seja do tipo do comentário. ([A1](#a1))  
 A1.3. Retorna para P3.   
 
 <a name="a2"/>
 
 ### Exclusão de comentário
-A2.1. Após P4, caso o comentário seja ofensivo ou esteja ferindo as políticas o professor pede para o sistema apagar.     
+A2.1. Após P4, caso o comentário seja ofensivo ou esteja ferindo as políticas o professor pede para o sistema apagar.   
 A2.2. Sistema verifica se confirma com as políticas.   
 A2.3. Professor confirma a exclusão.     
-A2.4. Professor envia mensagem.   
+A2.4. Professor envia mensagem. [MSG003] 
 A2.5.Exclusão é feita.   
 A2.6. Caso de uso se encerra.   
 
