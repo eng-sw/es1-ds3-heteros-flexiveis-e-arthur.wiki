@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+|11/09/2018|1.0|UCPS inteira feita, assim como outros tipos de requisitos não funcionais|Sarah Kayser
 
 ## Usabilidade  
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
