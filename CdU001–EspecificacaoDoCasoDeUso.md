@@ -4,7 +4,11 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+|28/08|1º|Criada a "base" do trabalho|Rodrigo Noll|
+|11/09|2º||Vitória Quintana|
+|11/09|3º||Arthur Baptista|
+|11/09|4º||Arthur Baptista|
+|11/09|5]|Arrumou alguns erros de sintaxe|Pablo Rogerio|
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
