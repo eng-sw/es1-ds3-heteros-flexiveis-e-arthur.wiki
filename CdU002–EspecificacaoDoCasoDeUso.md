@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 
 <img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
 
-**Resumo**: 
+**Resumo**: Aluno fará um comentário que será gerenciado e avaliado pelo Professor, caso não siga as políticas estabelecidas haverá uma exclusão do comentário.
 **Tipo**: Concreto 
 **Atores**:  
  - *Primário*: Aluno 
