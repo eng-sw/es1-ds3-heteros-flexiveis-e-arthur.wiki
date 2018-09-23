@@ -18,15 +18,15 @@ Data|Versão|Descrição|Autor
  - *Primário*: Professor 
  - *Secundário*: Não se aplica  
 
-## Fluxo Principal de Eventos:
-Em {Professor responde um usuário}
-P4.1. O sistema mostra as opções de tipo de resposta para o professor.
-P4.2. O professor escolhe a opção responder uma dúvida.(A2 - Cancelar a resposta)
-P4.3. O sistema mostra uma lista com as dúvidas dos alunos.
-P4.4. O professor clica em uma dúvida da lista e solicita os detalhes dessa dúvida.
-P4.5. O sistema apresenta os detalhes dessa dúvida.
-P4.6. O
-P4.7. O caso de uso retorna para o caso de uso base em .
+## Fluxo Principal de Eventos:   
+Em {Professor responde um usuário}   
+P4.1. O sistema mostra as opções de tipo de resposta para o professor.   
+P4.2. O professor escolhe a opção responder uma dúvida.(A2 - Cancelar a resposta)   
+P4.3. O sistema mostra uma lista com as dúvidas dos alunos.   
+P4.4. O professor clica em uma dúvida da lista e solicita os detalhes dessa dúvida.   
+P4.5. O sistema apresenta os detalhes dessa dúvida.   
+P4.6. O  
+P4.7. O caso de uso retorna para o caso de uso base em .   
 
 P3. O professor envia a solução para o sistema notificar o aluno.([A1](#a1)).  
 
