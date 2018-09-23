@@ -11,6 +11,7 @@
  - [CdU002 - Gerenciar comentários](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU002-%E2%80%93-Gerenciar-coment%C3%A1rios)
  - [CdU003 - Notificar atividades](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU003---Notificar-atividades)
  - [CdU004 - Excluir comentários](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU004---Excluir-coment%C3%A1rios)
+ - [CdU005 - Responder dúvida](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU005---Responder-d%C3%BAvida)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
