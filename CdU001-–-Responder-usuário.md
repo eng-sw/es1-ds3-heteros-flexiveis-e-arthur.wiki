@@ -16,7 +16,7 @@ Data|Versão|Descrição|Autor
 **Tipo**: Concreto 
 **Atores**:  
  - *Primário*: Professor 
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Secundário*: Não se aplica  
 
 ## Fluxo Principal de Eventos:
 P1. O professor visualiza as dúvidas deixadas pelo aluno.   
