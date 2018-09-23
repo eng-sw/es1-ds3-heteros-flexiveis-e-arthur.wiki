@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 |11/09|4º||Arthur Baptista|
 |11/09|5º|Arrumou alguns erros de sintaxe|Pablo Rogerio|
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Ator Primário]-(Caso de Uso)"/>
+<img src="http://yuml.me/trabalhodoif/diagram/scruffy/usecase/[Professor]-(&lt;&lt;Abstract&gt;&gt;;Registrar usuário), (Dúvidas)^(&lt;&lt;Abstract&gt;&gt;;Registrar usuário),(Comentários)^(&lt;&lt;Abstract&gt;&gt;;Registrar usuário) "/>
 
 **Resumo**: Professor irá identificar uma dúvida enviada pelo aluno e formular uma solução para a mesma, após isso, enviá-la para o aluno.  
 **Tipo**: Concreto 
