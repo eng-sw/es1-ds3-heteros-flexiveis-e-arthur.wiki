@@ -14,12 +14,12 @@
  - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
 
 ## Fluxo Principal de Eventos:
-P1.O aluno adiciona um comentário.   
-P2.O professor recebe notificação de atividade.   
-P3.O professor visualiza o comentário.   
-P4.O professor analisa se está dentro dos padrões de políticas do site.   
-P5.O professor retorna um feedback do comentário.   
-P6.Caso de uso se encerra.   
+P1. O aluno adiciona um comentário.   
+P2. O professor recebe notificação de atividade.   
+P3. O professor visualiza o comentário.   
+P4. O professor analisa se está dentro dos padrões de políticas do site.   
+P5. O professor retorna um feedback do comentário.   
+P6. O caso de uso se encerra.   
 
 
 ## Fluxos Alternativos:  
@@ -39,11 +39,11 @@ A2.2. Sistema verifica se confirma com as políticas.
 A2.3. Professor confirma a exclusão.     
 A2.4. Professor envia mensagem. [MSG003]  
 A2.5. Exclusão é feita.   
-A2.6. Caso de uso se encerra.   
+A2.6. O caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
 
 ### E1. Comentário gerenciado.     
 E1.1. Em P1, um erro no sistema aconteceu quando o aluno tentou gerenciar um comentário.   
 E1.2. O sistema exibe mensagem de erro[MSG001].     
-E1.3. Caso de uso se encerra.     
+E1.3. O caso de uso se encerra.     
