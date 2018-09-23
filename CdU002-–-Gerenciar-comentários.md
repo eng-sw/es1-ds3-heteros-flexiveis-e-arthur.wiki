@@ -1,14 +1,14 @@
 # CdU002 - Gerenciar comentários
 
 ### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-|11/09||------|criação da pagina para o caso de uso gerenciar comentarios|Vitória Quintana
+|Data|Versão|Descrição|Autor|
+-----|------|---------|-------|
+|11/09|------|criação da pagina para o caso de uso gerenciar comentarios|Vitória Quintana|
 
-<img src="http://yuml.me/ifdog/diagram/usecase/[Aluno]-(Gerenciar Comentários)"/>
+<img src="http://yuml.me/trabalhodoif/diagram/plain/usecase/[Aluno]-(Gerenciar comentários), [Professor]-(Excluir comentários),(Gerenciar comentários)&lt;(Excluir comentários),(Gerenciar comentários)&gt;(Notificar atividades)"/>
 
-**Resumo**: 
-**Tipo**: Concreto 
+**Resumo**:  
+**Tipo**: Concreto  
 **Atores**:  
  - *Primário*: Aluno 
  - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
@@ -37,8 +37,8 @@ A1.3. Retorna para P3.
 A2.1. Após P4, caso o comentário seja ofensivo ou esteja ferindo as políticas o professor pede para o sistema apagar.   
 A2.2. Sistema verifica se confirma com as políticas.   
 A2.3. Professor confirma a exclusão.     
-A2.4. Professor envia mensagem. [MSG003] 
-A2.5.Exclusão é feita.   
+A2.4. Professor envia mensagem. [MSG003]  
+A2.5. Exclusão é feita.   
 A2.6. Caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
