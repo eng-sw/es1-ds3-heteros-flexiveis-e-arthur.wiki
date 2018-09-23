@@ -3,47 +3,58 @@
 ### Histórico da Revisão
 |Data|Versão|Descrição|Autor|
 -----|------|---------|-------|
-|11/09|------|criação da pagina para o caso de uso gerenciar comentarios|Vitória Quintana|
 
-<img src="http://yuml.me/trabalhodoif/diagram/plain/usecase/[Aluno]-(Gerenciar comentários), [Professor]-(Excluir comentários),(Gerenciar comentários)&lt;(Excluir comentários),(Gerenciar comentários)&gt;(Notificar atividades)"/>
+
+<img src="http://yuml.me/trabalhodoif/diagram/plain/usecase/[Aluno]-(Gerenciar comentários), [Professor]-(Excluir comentários),(Gerenciar comentários)<(Excluir comentários),(Gerenciar comentários)>(Notificar atividades)"/>
 
 **Resumo**:  
 **Tipo**: Concreto  
 **Atores**:  
- - *Primário*: Aluno 
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: Aluno  
+ - *Secundário*: Não se aplica.  
 
-## Fluxo Principal de Eventos:
-P1. O aluno adiciona um comentário.   
-P2. O professor recebe notificação de atividade.   
-P3. O professor visualiza o comentário.   
-P4. O professor analisa se está dentro dos padrões de políticas do site.   
-P5. O professor retorna um feedback do comentário.   
-P6. O caso de uso se encerra.   
+## Fluxo Principal de Eventos:   
+P1. O aluno se autentica no sistema.(E1 - Falha na autenticação)   
+P2. O sistema carrega a tela home.   
+P3. O aluno solicita adicionar um comentário.(A2 - Editar um comentário)      
+P4. O sistema carrega as opções de áreas para adicionar um comentário.   
+P5. O aluno seleciona qual área deseja comentar.   
+P6. O sistema carrega o campo de texto.   
+P7. O aluno adiciona as informações do comentário e envia para análise.   
+P8. O sistema salva o comentário no banco de dados e espera pela ação de um professor.(E2 - Falha ao salvar)(A1 - Exclusão de comentário)   
+P9. O professor aprova o comentário.   
+P10. O sistema adiciona o comentário na área selecionada.    
+P11. O caso de uso se encerra.   
+
 
 
 ## Fluxos Alternativos:  
 
-<a name="a1"/>    
+<a name="A1"/>
 
-### Fluxo Alternativo 1
-A1.1. Após o P3, o professor cria opções para responder o comentário.    
-A1.2. O professor separa as opções para que seja do tipo do comentário. ([A1](#a1))  
-A1.3. Retorna para P3.   
+### Exclusão de comentário.   
+A1.1. [Excluir comentários]    
 
-<a name="a2"/>
+<a name = "A2"/>
 
-### Exclusão de comentário
-A2.1. Após P4, caso o comentário seja ofensivo ou esteja ferindo as políticas o professor pede para o sistema apagar.   
-A2.2. Sistema verifica se confirma com as políticas.   
-A2.3. Professor confirma a exclusão.     
-A2.4. Professor envia mensagem. [MSG003]  
-A2.5. Exclusão é feita.   
-A2.6. O caso de uso se encerra.   
+### Editar um comentário.    
+A2.1. O sistema carrega os comentários editáveis.   
+A2.2. O aluno seleciona qual comentário deseja editar.    
+A2.3. O sistema carrega o campo de texto.   
+A2.4. O aluno informa as novas informações do comentário e envia para análise.   
+A2.5. O sistema salva o comentário no banco de dados e espera pela ação de um professor.(E2 - Falha ao salvar)(A1 - Exclusão de comentário)   
+A2.6. O professor aprova o comentário.   
+A2.7. O sistema atualiza o comentário antigo com os dados do novo comentário.   
+A2.8. O caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
 
-### E1. Comentário gerenciado.     
-E1.1. Em P1, um erro no sistema aconteceu quando o aluno tentou gerenciar um comentário.   
-E1.2. O sistema exibe mensagem de erro[MSG001].     
-E1.3. O caso de uso se encerra.     
+### E1. Falha na autenticação.  
+E1.1. Em P1, o sistema percebe que houve um erro na autenticação.   
+E1.2. O sistema notifica o aluno sobre o erro e pede para ele tentar se autenticar novamente.[MSG]  
+E1.3. O caso de uso se encerra.  
+
+### E2. Falha ao salvar.     
+E2.1. Em P8, um erro aconteceu quando o sistema foi salvar os dados do comentário no banco de dados.    
+E2.2. O sistema exibe mensagem de erro.[MSG001]       
+E2.3. O caso de uso se encerra.     
