@@ -1,4 +1,4 @@
-# CdU002 -Gerenciar Comentários
+# CdU002 - Gerenciar comentários
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
