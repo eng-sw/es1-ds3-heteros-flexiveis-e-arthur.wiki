@@ -7,7 +7,8 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Especificação Do Caso De Uso](./CdU001–EspecificacaoDoCasoDeUso)
+ - [CdU001 - Responder usuário](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU001-%E2%80%93-Responder-usu%C3%A1rio)
+ - [CdU002 - Gerenciar comentários](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU002-%E2%80%93-Gerenciar-coment%C3%A1rios)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
