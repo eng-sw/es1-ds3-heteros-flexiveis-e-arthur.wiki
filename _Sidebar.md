@@ -2,7 +2,7 @@
  - [Documento de Visão](./documento_visao)
  - [Glossário](./glossario)
  - [Diagramas](./diagrama-caso-de-uso)
- - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
+ - [Regras de Negócio e Mensagens do Sistema](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema)
  - [Protótipos](./prototipos)
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
