@@ -1,4 +1,4 @@
-# CdU001 - Responder dúvidas
+# CdU001 - Responder usuário
 
 
 ### Histórico da Revisão
