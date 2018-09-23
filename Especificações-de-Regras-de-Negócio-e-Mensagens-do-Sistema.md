@@ -10,10 +10,11 @@ Data|Versão|Descrição|Autor
 
 /*### RNG001  
 A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
-### RNG002  
-A descrição da regra ... */
-### RNG001 
+
+### RNG001: 
 Se professor responder dúvida de aluno, sistema enviará notificação para Aluno;
+### RNG002:  
+A descrição da regra ... */
 
 ***
 
