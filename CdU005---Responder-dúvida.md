@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 |11/09|4º||Arthur Baptista|
 |11/09|5º|Arrumou alguns erros de sintaxe|Pablo Rogerio|
 
-<img src="http://yuml.me/trabalhodoif/diagram/scruffy/usecase/[Professor]-(<<Abstract>>;Responder usuário), (Dúvidas)^(<<Abstract>>;Responder usuário),(Comentários)^(<<Abstract>>;Responder usuário) "/>
+<img src="http://yuml.me/trabalhodoif/diagram/scruffy/usecase/[Professor]-(&lt;&lt;Abstract&gt;&gt;;Responder usuário), (Responder dúvida)^(&lt;&lt;Abstract&gt;&gt;;Responder usuário),(Responder comentário)^(&lt;&lt;Abstract&gt;&gt;;Responder usuário) "/>
 
 **Resumo**: Professor irá identificar uma dúvida enviada pelo aluno e formular uma solução para a mesma, após isso, enviá-la para o aluno.  
 **Tipo**: Concreto   
