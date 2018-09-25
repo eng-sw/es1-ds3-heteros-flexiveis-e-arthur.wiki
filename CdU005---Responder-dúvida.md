@@ -17,11 +17,11 @@ Data|Versão|Descrição|Autor
 ## Fluxo Principal de Eventos:   
 Em {Professor responde um usuário}   
 P4.1. O professor escolhe a opção responder uma dúvida.([A2](#A2))   
-P4.2. O sistema mostra uma lista com as dúvidas dos alunos.([RNG007](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng007))([MSG009](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009))   
+P4.2. O sistema mostra uma lista com as dúvidas dos alunos.([IV8](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv008))([RNG007](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng007))([MSG009](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009))   
 P4.3. O professor clica em uma dúvida da lista e solicita os detalhes dessa dúvida.([E1](#E1))      
-P4.4. O sistema apresenta os detalhes dessa dúvida.([E2](#E2))   
+P4.4. O sistema apresenta os detalhes dessa dúvida.([E2](#E2))([IV9](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv009))   
 P4.5. O professor solicita responder a dúvida selecionada.   
-P4.6. O sistema carrega o campo de texto para a resposta.   
+P4.6. O sistema carrega o campo de texto para a resposta.([IV10](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv010))   
 P4.7. O professor formula uma resposta e a envia.([A1](#A1))([MSG008](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg008))  
 P4.8. O caso de uso retorna para o caso de uso base em {Professor responde um usuário}.  
 
