@@ -23,7 +23,7 @@ P6. O sistema carrega o campo de texto.([IV4](https://github.com/eng-sw/es1-ds3-
 P7. O aluno adiciona as informações do comentário e envia para análise.([MSG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg001))   
 P8. O sistema salva o comentário no banco de dados e espera pela ação de um professor.([E2](#E2))([A1](#A1))   
 P9. O professor aprova o comentário.   
-P10. O sistema adiciona o comentário na área selecionada.([RNG003](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003))([MSG002](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg002))(Inclui CdU003 - Notificar atividades)   
+P10. O sistema adiciona o comentário na área selecionada.([RNG003](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003))([MSG002](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg002))([Inclui CdU003 - Notificar atividades](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU003---Notificar-atividades))   
 P11. O caso de uso se encerra.   
 
 
