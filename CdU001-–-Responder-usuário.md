@@ -16,9 +16,9 @@ Data|Versão|Descrição|Autor
 
 ## Fluxo Principal de Eventos:   
 P1. O professor se autentica no sistema.([E1](#E1))([RNG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001))    
-P2. O sistema carrega a tela home.([]())   
+P2. O sistema carrega a tela home.([IV1](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv001))   
 P3. O professor solicita responder um usuário.  
-P4. O sistema mostra as opções de tipo de resposta para o professor.([A1](#A1))([]())       
+P4. O sistema mostra as opções de tipo de resposta para o professor.([A1](#A1))([IV7](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv007))       
 P5. {Professor responde um usuário}   
 P6. O sistema salva a resposta e automaticamente envia para o aluno.([E2](#E2))([MSG008](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg008))    
 P7. O caso de uso se encerra.   
