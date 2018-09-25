@@ -18,8 +18,8 @@ Data|Versão|Descrição|Autor
 P1. O professor se autentica no sistema.(IV)(E1 - Falha na autenticação)(RNG001,RNG006)    
 P2. O sistema carrega a tela home.   
 P3. O professor solicita responder um usuário.  
-P4. O sistema mostra as opções de tipo de resposta para o professor.      
-P5. O Professor seleciona responder um usuário.   
+P4. O sistema mostra as opções de tipo de resposta para o professor.([A1](#a1))      
+P5. {Professor responde um usuário}   
 P6. O sistema salva a resposta e automaticamente envia para o aluno.(E2 - Erro ao salvar resposta)(MSG008)    
 P7. O caso de uso se encerra.   
 
@@ -28,11 +28,15 @@ P7. O caso de uso se encerra.
 
 ## Fluxos Alternativos:  
 
-<a name="a1"/>    
-
+<a name="A1"/>    
+A1.1. No lugar de P5, o professor não seleciona nenhuma opção e solicita deslogar.
+A1.2. O sistema solicita uma confirmação de deslogin.
+A1.3. O professor confirma o deslogin.
+A1.4. O sistema desloga e volta para a tela home.
+A1.5. O caso de uso se encerra.
 ### Fluxo Alternativo 1
 
-<a name="a2"/>
+<a name="A2"/>
 
 ### .
 A2.1. Em qualquer momento entre P1 e P1, Professor decide cancelar a resposta.  
