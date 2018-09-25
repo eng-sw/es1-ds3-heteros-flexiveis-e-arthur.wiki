@@ -22,3 +22,6 @@ Data|Versão|Descrição|Autor
 
 ## IV006   
 ([Atualizar comentário](https://app.moqups.com/vitquintana/XINawPZEjY/view/page/afe74c169))
+
+## IV007   
+([Áreas para resposta](https://app.moqups.com/vitquintana/XINawPZEjY/view/page/a5af03fde))
