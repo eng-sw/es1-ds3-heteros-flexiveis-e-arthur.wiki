@@ -14,14 +14,14 @@
  - *Secundário*: Não se aplica.  
 
 ## Fluxo Principal de Eventos:   
-P1. O aluno se autentica no sistema.(E1 - Falha na autenticação)(RNG001)   
+P1. O aluno se autentica no sistema.([E1](#E1))(RNG001)   
 P2. O sistema carrega a tela home.   
-P3. O aluno solicita adicionar um comentário.(A2 - Editar um comentário)      
+P3. O aluno solicita adicionar um comentário.([A2](#A2))     
 P4. O sistema carrega as opções de áreas para adicionar um comentário.  
 P5. O aluno seleciona qual área deseja comentar.(RNG002)   
 P6. O sistema carrega o campo de texto.   
 P7. O aluno adiciona as informações do comentário e envia para análise.(MSG001)   
-P8. O sistema salva o comentário no banco de dados e espera pela ação de um professor.(E2 - Falha ao salvar)(A1 - Exclusão de comentário)   
+P8. O sistema salva o comentário no banco de dados e espera pela ação de um professor.([E2](#E2))([A1](#A1))   
 P9. O professor aprova o comentário.   
 P10. O sistema adiciona o comentário na área selecionada.(RNG003,MSG002)   
 P11. O caso de uso se encerra.   
@@ -42,19 +42,23 @@ A2.1. O sistema carrega os comentários editáveis.
 A2.2. O aluno seleciona qual comentário deseja editar.    
 A2.3. O sistema carrega o campo de texto.   
 A2.4. O aluno informa as novas informações do comentário e envia para análise.(MSG001)   
-A2.5. O sistema salva o comentário no banco de dados e espera pela ação de um professor.(E2 - Falha ao salvar)(A1 - Exclusão de comentário)   
+A2.5. O sistema salva o comentário no banco de dados e espera pela ação de um professor.([E2](#E2))([A1](#A1))
 A2.6. O professor aprova o comentário.(RNG003)   
 A2.7. O sistema atualiza o comentário antigo com os dados do novo comentário.   
 A2.8. O caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
 
-### E1. Falha na autenticação.  
+<a name = "E1"/>
+
+### Falha na autenticação.  
 E1.1. Em P1, o sistema percebe que houve um erro na autenticação.   
 E1.2. O sistema notifica o aluno sobre o erro e pede para ele tentar se autenticar novamente.(MSG003)  
 E1.3. O caso de uso se encerra.  
 
-### E2. Falha ao salvar.     
+<a name = "E2"/>
+
+### Falha ao salvar.     
 E2.1. Em P8, um erro aconteceu quando o sistema foi salvar os dados do comentário no banco de dados.    
 E2.2. O sistema exibe mensagem de erro.[MSG004]       
 E2.3. O caso de uso se encerra.     
