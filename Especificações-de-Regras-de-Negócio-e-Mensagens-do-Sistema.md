@@ -30,9 +30,15 @@ O comentário só poderá ser salvo se estiver dentro dos padrões de política 
 ### RNG004:
 O sistema só excluirá um comentário se estiver ferindo os padrões de política do sistema.
 ### RNG005:
-O sistema só exibe a lista de comentários se o usuários estiver autenticado.
+O sistema só exibe a lista de comentários se o usuário estiver autenticado.
 ### RNG006:
 Autenticações com erros devem ser feitas novamente.
+### RNG007:
+O sistema só exibe a lista de dúvidas se o usuário estiver autenticado.
+### RNG008:
+Os campos com asterisco devem ser obrigatoriamente preenchidos.
+### RNG009:
+Cancelamentos só são feitos pelo sistema se houver uma confirmação do usuário.
 ***
 
 ## 2. Mensagens do Sistema  
@@ -54,3 +60,11 @@ Erro na exclusão,  por favor tente novamente! [ERRO]
 Cancelamento feito com sucesso! [SUCESSO]
 ### MSG008:
 Sua solução foi enviada! [SUCESSO]
+### MSG009:
+Por favor esteja autenticado! [ALERTA]
+### MSG010:
+Por favor, preencha todos os campos sinalizados com *. [ALERTA]
+### MSG011:
+Por favor, confirme o cancelamento! [ALERTA]
+### MSG012:
+Uma falha está ocorrendo! [ERRO]
