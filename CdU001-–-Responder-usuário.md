@@ -17,12 +17,13 @@ Data|Versão|Descrição|Autor
 ## Fluxo Principal de Eventos:   
 P1. O professor se autentica no sistema.(IV)(E1 - Falha na autenticação)   
 P2. O sistema carrega a tela home.   
-P3. O professor solicita responder um usuário.   
-P4. {Professor responde um usuário}   
-P5. Caso de uso se encerra.   
+P3. O professor solicita responder um usuário.
+P4. O sistema mostra as opções de tipo de resposta para o professor.      
+P4. {Professor responde um usuário} 
+P5. O sistema salva a resposta e automaticamente envia para o aluno.(E2 - Erro ao salvar resposta)  
+P6. O caso de uso se encerra.   
 
 P3. O professor envia a solução para o sistema notificar o aluno.([A1](#a1)).   
-
 
 
 ## Fluxos Alternativos:  
@@ -30,19 +31,12 @@ P3. O professor envia a solução para o sistema notificar o aluno.([A1](#a1)).
 <a name="a1"/>    
 
 ### Fluxo Alternativo 1
-A1.1. Após o P1, o professor cria opções para a dúvida.  
-A1.2. Após o P1, o professor busca a melhor opção de solução entre as possíveis.  
-A1.3. Retorna para P3.  
 
 <a name="a2"/>
 
-### Cancelar a resposta
+### .
 A2.1. Em qualquer momento entre P1 e P1, Professor decide cancelar a resposta.  
-A2.2. Sistema solicita uma confirmação do cancelamento para Professor.  
-A2.3. Professor confirma o cancelamento.  
-A2.4. Sistema solicita que o professor informe se deseja salvar o que já foi feito até o momento.   
-A2.5. Professor salva o que já foi feito.   
-A2.6. Caso de uso se encerra.   
+A2.6. O caso de uso se encerra.   
 
 
 
@@ -54,7 +48,7 @@ E1.1. Em P1, o sistema percebe que houve um erro na autenticação.
 E1.2. O sistema notifica o professor sobre o erro e pede para ele tentar se autenticar novamente.[MSG]  
 E1.3. O caso de uso se encerra.  
 
-### E1. Pergunta não pôde ser respondida.  
-E1.1. Em P2, professor verifica que não há uma resposta para a dúvida.  
-E1.2. O sistema exibe mensagem de erro([MSG001](./regras_mensagens#msg001)).  
-E1.3. Caso de uso se encerra.  
+### E2. Erro ao salvar resposta.  
+E2.1. Em P5, um erro aconteceu quando o sistema foi salvar a resposta no banco de dados.
+E2.2. O sistema exibe mensagem de erro.([MSG004](link)) ou ([MSG001](./regras_mensagens#msg001))   
+E2.3. O caso de uso se encerra. 
