@@ -16,8 +16,8 @@
 ## Fluxo Principal de Eventos:   
 P1. O aluno se autentica no sistema.([RNG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001))([E1](#E1))  
 P2. O sistema carrega a tela home.   
-P3. O aluno solicita adicionar um comentário.([A2](#A2))     
-P4. O sistema carrega as opções de áreas para adicionar um comentário.  
+P3. O aluno solicita adicionar um comentário.   
+P4. O sistema carrega as opções de áreas para adicionar um comentário.([A2](#A2))       
 P5. O aluno seleciona qual área deseja comentar.([RNG002](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002))   
 P6. O sistema carrega o campo de texto.   
 P7. O aluno adiciona as informações do comentário e envia para análise.([MSG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg001))   
@@ -38,7 +38,7 @@ A1.1. [Excluir comentários]
 <a name = "A2"/>
 
 ### Editar um comentário.    
-A2.1. O sistema carrega os comentários editáveis.   
+A2.1. No lugar de P4, o sistema carrega os comentários editáveis.   
 A2.2. O aluno seleciona qual comentário deseja editar.    
 A2.3. O sistema carrega o campo de texto.   
 A2.4. O aluno informa as novas informações do comentário e envia para análise.([MSG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg001))    
