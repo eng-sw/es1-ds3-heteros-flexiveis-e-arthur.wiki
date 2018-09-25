@@ -22,11 +22,11 @@ Data|Versão|Descrição|Autor
 A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
 
 ### RNG001: 
-A autenticação só será validade caso o login seja em minúsculo.
+A autenticação só será valida caso o login seja em minúsculo.
 ### RNG002:  
 Só pode ser selecionado uma área de comentário por vez.
 ### RNG003:  
-O comentário só poderá ser salvo se estiver dentro dos padrões de política do sistema.
+O comentário só poderá ser confirmado se estiver dentro dos padrões de política do sistema.
 ### RNG004:
 O sistema só excluirá um comentário se estiver ferindo os padrões de política do sistema.
 ### RNG005:
