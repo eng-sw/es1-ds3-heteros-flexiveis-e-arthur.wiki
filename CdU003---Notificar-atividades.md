@@ -7,15 +7,16 @@
 
 <img src="http://yuml.me/trabalhodoif/diagram/plain/usecase/[Aluno]-(Gerenciar comentários), [Professor]-(Excluir comentários),(Gerenciar comentários)<(Excluir comentários),(Gerenciar comentários)>(Notificar atividades)"/>
 
-**Resumo**:  
+**Resumo**:O sistema irá avisar o usuário de alguma atividade específica.
 **Tipo**: Abstrato  
 **Atores**:  
  - *Primário*: Não se aplica. 
  - *Secundário*: Não se aplica. 
 
 ## Fluxo Principal de Eventos:
-P1. 
-P11. O caso de uso se encerra.
+P1. Sistema valida os dados dos usuários a serem notificados.
+P2. Sistema notifica usuários.
+P3. O caso de uso se encerra.
 
 
 ## Fluxos Alternativos:  
