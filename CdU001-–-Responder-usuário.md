@@ -42,9 +42,9 @@ A1.5. O caso de uso se encerra.
 
 ### Usuário sem conteúdo.
 
-A1.1. O professor não seleciona nenhum usuário e envia.(RNG010)
-A1.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.(MSG010)
-A1.3. O caso de uso se encerra. 
+A1.1. O professor não seleciona nenhum usuário e envia.(RNG010)  
+A1.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.(MSG010)  
+A1.3. O caso de uso se encerra.   
 
 
 
