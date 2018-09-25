@@ -18,7 +18,7 @@ P1. O aluno se autentica no sistema.(E1 - Falha na autenticação)(RNG001)
 P2. O sistema carrega a tela home.   
 P3. O aluno solicita adicionar um comentário.(A2 - Editar um comentário)      
 P4. O sistema carrega as opções de áreas para adicionar um comentário.  
-P5. O aluno seleciona qual área deseja comentar.(RNG002)
+P5. O aluno seleciona qual área deseja comentar.(RNG002)   
 P6. O sistema carrega o campo de texto.   
 P7. O aluno adiciona as informações do comentário e envia para análise.(MSG001)   
 P8. O sistema salva o comentário no banco de dados e espera pela ação de um professor.(E2 - Falha ao salvar)(A1 - Exclusão de comentário)   
