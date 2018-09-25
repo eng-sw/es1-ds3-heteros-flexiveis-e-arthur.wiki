@@ -45,12 +45,16 @@ A2.6. Caso de uso retorna para P7.
 
 ## Fluxos de Exceção:  
 
-### E1. Falha na Exclusão  
+<a name = "E1"/>
+
+### Falha na Exclusão  
 E1.1. Em P6, o sistema percebe que houve um erro na exclusão.  
 E1.2. O sistema notifica o professor sobre o erro e pede para que tente novamente.([MSG006](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg006))  
 E1.3. O caso de uso se encerra.  
 
-### E2. Falha na lista de comentários      
+<a name = "E2"/>
+
+### Falha na lista de comentários      
 E2.1. Em P2, um erro aconteceu quando o sistema foi procurar os dados no banco de dados.  
 E2.2. O sistema exibe mensagem de erro.([MSG004](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg004))    
 E2.3. O caso de uso se encerra.    
