@@ -15,12 +15,12 @@ Data|Versão|Descrição|Autor
  - *Secundário*: Não se aplica  
 
 ## Fluxo Principal de Eventos:   
-P1. O professor se autentica no sistema.(IV)([E1](#E1))(RNG001,RNG006)    
+P1. O professor se autentica no sistema.(IV)([E1](#E1))([RNG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001))    
 P2. O sistema carrega a tela home.   
 P3. O professor solicita responder um usuário.  
 P4. O sistema mostra as opções de tipo de resposta para o professor.([A1](#A1))      
 P5. {Professor responde um usuário}   
-P6. O sistema salva a resposta e automaticamente envia para o aluno.([E2](#E2))(MSG008)    
+P6. O sistema salva a resposta e automaticamente envia para o aluno.([E2](#E2))([MSG008](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg008))    
 P7. O caso de uso se encerra.   
 
 
@@ -40,8 +40,8 @@ A1.5. O caso de uso se encerra.
 
 ### Usuário sem conteúdo.
 
-A2.1. O professor não seleciona nenhum usuário e envia.(RNG010)  
-A2.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.(MSG010)  
+A2.1. O professor não seleciona nenhum usuário e envia.([RNG010]())  
+A2.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.([MSG010](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg010))  
 A2.3. O caso de uso se encerra.   
 
 
@@ -51,13 +51,13 @@ A2.3. O caso de uso se encerra.
 <a name="E1"/>  
 
 ### Falha na autenticação.  
-E1.1. Em P1, o sistema percebe que houve um erro na autenticação. (RNG001,RNG006)   
-E1.2. O sistema notifica o professor sobre o erro e pede para ele tentar se autenticar novamente.(MSG003)     
+E1.1. Em P1, o sistema percebe que houve um erro na autenticação. ([RNG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001))([RNG006](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng006))   
+E1.2. O sistema notifica o professor sobre o erro e pede para ele tentar se autenticar novamente.([MSG003](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg003))     
 E1.3. O caso de uso se encerra.  
 
 <a name="E2"/>  
 
 ### Erro ao salvar resposta.  
 E2.1. Em P5, um erro aconteceu quando o sistema foi salvar a resposta no banco de dados.   
-E2.2. O sistema exibe mensagem de erro.((MSG004)(link))    
+E2.2. O sistema exibe mensagem de erro.([MSG004](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg004))    
 E2.3. O caso de uso se encerra. 
