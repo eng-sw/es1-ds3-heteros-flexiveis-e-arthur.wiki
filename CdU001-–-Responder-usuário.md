@@ -40,7 +40,7 @@ A1.5. O caso de uso se encerra.
 
 ### Usuário sem conteúdo.
 
-A2.1. O professor não seleciona nenhum usuário e envia.([RNG010]())  
+A2.1. O professor não seleciona nenhum usuário e envia.([RNG010](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng010))  
 A2.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.([MSG010](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg010))  
 A2.3. O caso de uso se encerra.   
 
