@@ -37,3 +37,9 @@ Data|Versão|Descrição|Autor
 
 ## IV010   
 ([Responder dúvida](https://app.moqups.com/vitquintana/XINawPZEjY/edit/page/a78013eb3))
+
+## IV011   
+([Lista de comentários apagaveis](https://app.moqups.com/vitquintana/XINawPZEjY/view/page/a4e6f0fff))
+
+## IV012   
+([Lista de comentários filtrados](https://app.moqups.com/vitquintana/XINawPZEjY/view/page/af74221f8))
