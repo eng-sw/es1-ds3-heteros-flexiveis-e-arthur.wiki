@@ -30,7 +30,7 @@ O comentário só poderá ser confirmado se estiver dentro dos padrões de polí
 ### RNG004:
 O sistema só excluirá um comentário se estiver ferindo os padrões de política do sistema.
 ### RNG005:
-O sistema só exibe a lista de comentários se o usuário estiver autenticado. Caso não esteja autenticado, a mensagem ([MSG009](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009)) é exibida e o fluxo de exceção ([E2](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU004---Excluir-coment%C3%A1rios#e2-falha-na-lista-de-coment%C3%A1rios)) é invocado.
+O sistema só exibe a lista de comentários se o usuário estiver autenticado. Caso não esteja autenticado, a mensagem ([MSG009](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009)) é exibida e o fluxo de exceção ([E2](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU004---Excluir-coment%C3%A1rios#falha-na-lista-de-coment%C3%A1rios)) é invocado.
 ### RNG006:
 Autenticações com erros devem ser feitas novamente.
 ### RNG007:
