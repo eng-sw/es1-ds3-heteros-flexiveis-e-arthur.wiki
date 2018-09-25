@@ -53,6 +53,7 @@ E1.1. Em P3, o sistema não consegue notificar os usuários.
 E1.2. Sistema informa erro desconhecido.
 E1.3. O caso de uso se encerra.  
 
-### E2. .     
-E2.1. .     
+### E2.Conta não existe mais.     
+E2.1. Em P2, o sistema verifica que a conta a ser notificada não existe mais .    
+E2.2. O sistema notifica o usuário que deseja notificar de que não foi possível enviar a notificação. 
 E2.3. O caso de uso se encerra.     
