@@ -25,21 +25,19 @@ A descrição da regra pode ser feita em linguagem natural e obedecendo tipicame
 A autenticação só será valida caso o login seja em minúsculo.
 ### RNG002:  
 Só pode ser selecionado uma área de comentário por vez.
-### RNG003:  
-O comentário só poderá ser confirmado se estiver dentro dos padrões de política do sistema.
-### RNG004:
+### RNG003:
 O sistema só excluirá um comentário se estiver ferindo os padrões de política do sistema.
-### RNG005:
+### RNG004:
 O sistema só exibe a lista de comentários se o usuário estiver autenticado. Caso não esteja autenticado, a mensagem ([MSG009](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009)) é exibida e o fluxo de exceção ([E2](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/CdU004---Excluir-coment%C3%A1rios#falha-na-lista-de-coment%C3%A1rios)) é invocado.
-### RNG006:
+### RNG005:
 Autenticações com erros devem ser feitas novamente.
-### RNG007:
+### RNG006:
 O sistema só exibe a lista de dúvidas se o usuário estiver autenticado.
-### RNG008:
+### RNG007:
 Os campos com asterisco devem ser obrigatoriamente preenchidos.
-### RNG009:
+### RNG008:
 Cancelamentos só são feitos pelo sistema se houver uma confirmação do usuário.
-### RNG010:
+### RNG09:
 O sistema não irá prosseguir sem que um usuário esteja selecionado.
 ***
 
