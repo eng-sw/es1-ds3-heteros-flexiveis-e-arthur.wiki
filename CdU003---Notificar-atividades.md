@@ -48,8 +48,9 @@ A2.3  O caso de uso se encerra.
 
 ## Fluxos de Exceção:  
 
-### E1. .  
-E1.1. .
+### E1. Notificação falhou.  
+E1.1. Em P3, o sistema não consegue notificar os usuários.
+E1.2. Sistema informa erro desconhecido.
 E1.3. O caso de uso se encerra.  
 
 ### E2. .     
