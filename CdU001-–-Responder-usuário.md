@@ -40,9 +40,11 @@ A1.5. O caso de uso se encerra.
 
 <a name="A2"/>
 
-### .  
-A2.1. Em qualquer momento entre P1 e P1, Professor decide cancelar a resposta.  
-A2.6. O caso de uso se encerra.   
+### Usuário sem conteúdo.
+
+A1.1. O professor não seleciona nenhum usuário e envia.(RNG010)
+A1.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.(MSG010)
+A1.3. O caso de uso se encerra. 
 
 
 
