@@ -15,11 +15,11 @@
 
 ## Fluxo Principal de Eventos:   
 P1. O professor solicita visualizar um comentário.  
-P2. O sistema exibe uma lista dos comentários. (RNG005,MSG009)  
-P3. O professor seleciona um comentário e opção que quer excluir.  
-P4. O sistema pede a confirmação da exclusão.(MSG005)  
+P2. O sistema exibe uma lista dos comentários. (RNG005,MSG009)([E2](#E2))  
+P3. O professor seleciona um comentário e opção que quer excluir.([A1](#A1))  
+P4. O sistema pede a confirmação da exclusão.(MSG005)([A2](#A2))  
 P5. O professor confirma a exclusão.  
-P6. O sistema exclui o comentário.(RNG004)  
+P6. O sistema exclui o comentário.(RNG004)([E1](#E1))  
 P7. O caso de uso se encerra.     
 
 
