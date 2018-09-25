@@ -15,21 +15,36 @@
 
 ## Fluxo Principal de Eventos:
 P1. Sistema valida os dados dos usuários a serem notificados.
-P2. Sistema notifica usuários.
-P3. O caso de uso se encerra.
+
+P2. Sistema verifica o que deve ser notificado.
+
+P3. Sistema notifica usuários.
+
+P4. O caso de uso se encerra.
 
 
 ## Fluxos Alternativos:  
 
 <a name="A1"/>
 
-### .   
-A1.1.    
+### Notificar comentário 
+A1.1. Em P2, o sistema verifica que deve notificar de um comentário.
+
+A1.2. Em P3, o sistema notifica o usuário sobre um comentário.
+
+A1.3 O caso de uso se encerra.
+
+   
 
 <a name = "A2"/>
 
-### .    
-A2.1. .
+### Notificar dúvida 
+A2.1. Em P2, o sistema verifica que deve notificar de uma dúvida.
+
+A2.2. Em P3, o sistema notifica o usuário sobre uma dúvida .
+
+A2.3  O caso de uso se encerra.
+
 
 ## Fluxos de Exceção:  
 
