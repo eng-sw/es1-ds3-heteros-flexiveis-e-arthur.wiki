@@ -15,10 +15,10 @@ Data|Versão|Descrição|Autor
  - *Secundário*: Não se aplica  
 
 ## Fluxo Principal de Eventos:   
-P1. O professor se autentica no sistema.(IV)([E1](#E1))([RNG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001))    
-P2. O sistema carrega a tela home.   
+P1. O professor se autentica no sistema.([E1](#E1))([RNG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001))    
+P2. O sistema carrega a tela home.([]())   
 P3. O professor solicita responder um usuário.  
-P4. O sistema mostra as opções de tipo de resposta para o professor.([A1](#A1))      
+P4. O sistema mostra as opções de tipo de resposta para o professor.([A1](#A1))([]())       
 P5. {Professor responde um usuário}   
 P6. O sistema salva a resposta e automaticamente envia para o aluno.([E2](#E2))([MSG008](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg008))    
 P7. O caso de uso se encerra.   
@@ -33,7 +33,7 @@ P7. O caso de uso se encerra.
 A1.1. No lugar de P5, o professor não seleciona nenhuma opção e solicita deslogar.   
 A1.2. O sistema solicita uma confirmação de deslogin.   
 A1.3. O professor confirma o deslogin.   
-A1.4. O sistema desloga e volta para a tela home.   
+A1.4. O sistema desloga e volta para a tela home.([IV0](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv000))    
 A1.5. O caso de uso se encerra.   
 
 <a name="A2"/>
