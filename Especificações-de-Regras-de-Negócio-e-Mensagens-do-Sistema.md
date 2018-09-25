@@ -39,6 +39,8 @@ O sistema só exibe a lista de dúvidas se o usuário estiver autenticado.
 Os campos com asterisco devem ser obrigatoriamente preenchidos.
 ### RNG009:
 Cancelamentos só são feitos pelo sistema se houver uma confirmação do usuário.
+### RNG010:
+O sistema não irá prosseguir sem que um usuário esteja selecionado.
 ***
 
 ## 2. Mensagens do Sistema  
@@ -63,7 +65,7 @@ Sua solução foi enviada! [SUCESSO]
 ### MSG009:
 Por favor esteja autenticado! [ALERTA]
 ### MSG010:
-Por favor, preencha todos os campos sinalizados com *. [ALERTA]
+Por favor, preencha todos os campos sinalizados com * ou os campos necessários. [ALERTA]
 ### MSG011:
 Por favor, confirme o cancelamento! [ALERTA]
 ### MSG012:
