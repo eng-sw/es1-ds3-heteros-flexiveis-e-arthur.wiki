@@ -36,15 +36,13 @@ A1.3. O professor confirma o deslogin.
 A1.4. O sistema desloga e volta para a tela home.   
 A1.5. O caso de uso se encerra.   
 
-### Fluxo Alternativo 1
-
 <a name="A2"/>
 
 ### Usuário sem conteúdo.
 
-A1.1. O professor não seleciona nenhum usuário e envia.(RNG010)  
-A1.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.(MSG010)  
-A1.3. O caso de uso se encerra.   
+A2.1. O professor não seleciona nenhum usuário e envia.(RNG010)  
+A2.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.(MSG010)  
+A2.3. O caso de uso se encerra.   
 
 
 
