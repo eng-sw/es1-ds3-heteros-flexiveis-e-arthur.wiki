@@ -25,3 +25,12 @@ Data|Versão|Descrição|Autor
 
 ## IV007   
 ([Áreas para resposta](https://app.moqups.com/vitquintana/XINawPZEjY/view/page/a5af03fde))
+
+## IV008   
+([Lista de dúvidas](https://app.moqups.com/vitquintana/XINawPZEjY/view/page/abfcc5c17))
+
+## IV009   
+([Detalhes da dúvida](https://app.moqups.com/vitquintana/XINawPZEjY/view/page/a0e1c12e9))
+
+## IV010   
+([Responder dúvida](https://app.moqups.com/vitquintana/XINawPZEjY/edit/page/a78013eb3))
