@@ -15,7 +15,7 @@
 
 ## Fluxo Principal de Eventos:   
 P1. O professor solicita visualizar um comentário.  
-P2. O sistema exibe uma lista dos comentários. (RNG005)  
+P2. O sistema exibe uma lista dos comentários. (RNG005,MSG009)  
 P3. O professor seleciona um comentário e opção que quer excluir.  
 P4. O sistema pede a confirmação da exclusão.(MSG005)  
 P5. O professor confirma a exclusão.  
@@ -38,7 +38,7 @@ A1.4. Caso de uso retorna para P4.
 ### Cancelamento de exclusão    
 A2.1. Em P4, o sistema solicita a confirmação da exclusão.  
 A2.2. O professor opta por cancelar a exclusão.  
-A2.3. O sistema pede a confirmação de cancelamento.  
+A2.3. O sistema pede a confirmação de cancelamento.(RNG009,MSG011)  
 A2.4. O professor confirma o cancelamento.  
 A2.5. O sistema informa mensagem de cancelamento.(MSG007)  
 A2.6. Caso de uso retorna para P7.  
