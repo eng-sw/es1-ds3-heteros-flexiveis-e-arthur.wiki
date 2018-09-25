@@ -23,7 +23,7 @@ P6. O sistema carrega o campo de texto.
 P7. O aluno adiciona as informações do comentário e envia para análise.(MSG001)   
 P8. O sistema salva o comentário no banco de dados e espera pela ação de um professor.([E2](#E2))([A1](#A1))   
 P9. O professor aprova o comentário.   
-P10. O sistema adiciona o comentário na área selecionada.(RNG003,MSG002)   
+P10. O sistema adiciona o comentário na área selecionada.(RNG003,MSG002,Inclui CdU003 - Notificar atividades)   
 P11. O caso de uso se encerra.   
 
 
