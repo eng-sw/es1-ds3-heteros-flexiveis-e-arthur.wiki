@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------|
-|1.0|1º|Mudou o título|Pablo Rogerio|
+
 
 ## 1. Regras de Negócio
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
@@ -12,9 +12,12 @@ Data|Versão|Descrição|Autor
 A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
 
 ### RNG001: 
-Se professor responder dúvida de aluno, sistema enviará notificação para Aluno;
+A autenticação só será validade caso o login seja em minúsculo.
 ### RNG002:  
-A descrição da regra ... */
+Só pode ser selecionado uma área de comentário por vez.
+### RNG003:  
+O comentário só poderá ser salvo se estiver nos padrões de política do sistema.
+### RNG004:
 
 ***
 
@@ -22,6 +25,10 @@ A descrição da regra ... */
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-Não houve solução para o problema!!!
+Digite aqui seu comentário! [COMENTÁRIO]
 ### MSG002:  
-Resposta enviada ao aluno.
+Comentário adicionado! [SUCESSO]
+### MSG003: 
+Erro na autenticação , por favor tente novamente! [ERRO]
+### MSG004:
+Erro no sistema![ERRO]
