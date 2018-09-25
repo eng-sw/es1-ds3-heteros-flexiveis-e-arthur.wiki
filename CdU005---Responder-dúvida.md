@@ -37,7 +37,7 @@ P4.8. O caso de uso retorna para o caso de uso base em {Professor responde um us
 <a name="A1"/>    
 
 ### Resposta sem conteúdo.
-A1.1. O professor não preenche o campo de texto e envia.  
+A1.1. No lugar de P4.7., o professor não preenche o campo de texto e envia.  
 A1.2. O sistema mostra uma mensagem para o professor e continua na mesma tela.  
 A1.3. O caso de uso se encerra.  
 
@@ -56,10 +56,10 @@ A2.4. O caso de uso se encerra.
 
 
 ### E1. Lista de dúvidas vazia.    
-E1.1. Em P4.3. o professor clica na lista de dúvidas que esta vazia.   
+E1.1. No lugar de P4.3., o professor clica na lista de dúvidas que esta vazia.   
 E1.2. O sistema carrega a tela home e exibe uma mensagem de falha.  
 E1.3. O caso de uso se encerra.   
 
 ### E2. Erro ao detalhar.  
-E2.1. Em P4.4. o sistema falha ao exibir os detalhes da dúvida selecionada e exibe uma mensagem de erro.([MSG001]./regras_mensagens#msg001)).  
+E2.1. No lugar de P4.4., o sistema falha ao exibir os detalhes da dúvida selecionada e exibe uma mensagem de erro.([MSG001]./regras_mensagens#msg001)).  
 E2.2. O caso de uso se encerra.  
