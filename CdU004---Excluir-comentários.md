@@ -15,8 +15,8 @@
 
 ## Fluxo Principal de Eventos:   
 P1. O professor solicita visualizar um comentário.  
-P2. O sistema exibe uma lista dos comentários. ([RNG005](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng005))([MSG009](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009))([E2](#E2))  
-P3. O professor seleciona um comentário e opção que quer excluir.([A1](#A1))  
+P2. O sistema exibe uma lista dos comentários. ([IV11](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv011))([RNG005](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng005))([MSG009](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009))([E2](#E2))  
+P3. O professor seleciona um comentário e solicita exclusão.([A1](#A1))  
 P4. O sistema pede a confirmação da exclusão.([MSG005](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg005))([A2](#A2))  
 P5. O professor confirma a exclusão.  
 P6. O sistema exclui o comentário.([RNG004](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng004))([E1](#E1))  
@@ -28,8 +28,8 @@ P7. O caso de uso se encerra.
 <a name="A1"/>
 
 ### Filtrar comentário   
-A1.1. Em P3, o professor escolhe filtrar os comentários pelo um tipo.  
-A1.2. O sistema mostra a lista de comentários filtrados.([RNG005](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng005))  
+A1.1. Em P3, o professor escolhe filtrar os comentários pelo tipo.  
+A1.2. O sistema mostra a lista de comentários filtrados.([IV12](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/prototipos#iv012))([RNG005](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng005))  
 A1.3. O professor seleciona as suas opções de comentários.  
 A1.4. Caso de uso retorna para P4.  
 
