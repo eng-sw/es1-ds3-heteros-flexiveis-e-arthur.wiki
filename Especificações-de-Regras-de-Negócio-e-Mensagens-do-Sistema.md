@@ -8,7 +8,17 @@ Data|Versão|Descrição|Autor
 ## 1. Regras de Negócio
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
-### RNG001  
+# Especificações de Regras de Negócio e Mensagens do Sistema 
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------|
+
+
+## 1. Regras de Negócio
+<sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
+
+/*### RNG001  
 A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
 
 ### RNG001: 
@@ -16,9 +26,13 @@ A autenticação só será validade caso o login seja em minúsculo.
 ### RNG002:  
 Só pode ser selecionado uma área de comentário por vez.
 ### RNG003:  
-O comentário só poderá ser salvo se estiver nos padrões de política do sistema.
+O comentário só poderá ser salvo se estiver dentro dos padrões de política do sistema.
 ### RNG004:
-
+O sistema só excluirá um comentário se estiver ferindo os padrões de política do sistema.
+### RNG005:
+O sistema só exibe a lista de comentários se o usuários estiver autenticado.
+### RNG006:
+Autenticações com erros devem ser feitas novamente.
 ***
 
 ## 2. Mensagens do Sistema  
@@ -32,3 +46,11 @@ Comentário adicionado! [SUCESSO]
 Erro na autenticação , por favor tente novamente! [ERRO]
 ### MSG004:
 Erro no sistema![ERRO]
+### MSG005:
+Por favor, confirme a exclusão. [ALERTA]
+### MSG006:
+Erro na exclusão,  por favor tente novamente! [ERRO]
+### MSG007:
+Cancelamento feito com sucesso! [SUCESSO]
+### MSG008:
+Sua solução foi enviada! [SUCESSO]
