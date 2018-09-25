@@ -38,14 +38,15 @@ A1.1. [Excluir comentários]
 <a name = "A2"/>
 
 ### Editar um comentário.    
-A2.1. No lugar de P4, o sistema carrega os comentários editáveis.   
-A2.2. O aluno seleciona qual comentário deseja editar.    
-A2.3. O sistema carrega o campo de texto.   
-A2.4. O aluno informa as novas informações do comentário e envia para análise.([MSG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg001))    
-A2.5. O sistema salva o comentário no banco de dados e espera pela ação de um professor.([E2](#E2))([A1](#A1))  
-A2.6. O professor aprova o comentário.([RNG003](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003))  
-A2.7. O sistema atualiza o comentário antigo com os dados do novo comentário.   
-A2.8. O caso de uso se encerra.   
+A2.1. No lugar de P3, o aluno solicita editar um comentário.
+A2.2. O sistema carrega a lista dos comentários editáveis.   
+A2.3. O aluno seleciona qual comentário deseja editar.    
+A2.4. O sistema carrega o campo de texto.   
+A2.5. O aluno informa as novas informações do comentário e envia para análise.([MSG001](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg001))    
+A2.6. O sistema salva o comentário no banco de dados e espera pela ação de um professor.([E2](#E2))([A1](#A1))  
+A2.7. O professor aprova o comentário.([RNG003](https://github.com/eng-sw/es1-ds3-heteros-flexiveis-e-arthur/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003))  
+A2.8. O sistema atualiza o comentário antigo com os dados do novo comentário.   
+A2.9. O caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
 
